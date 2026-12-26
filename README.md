@@ -11,6 +11,8 @@
 - [Alerta de certificado](playbooks/alerta-certificado.md)
 - [Handover de turno](playbooks/handover-turno.md)
 - [Exemplo preenchido — incidente sintético](exemplos/incidente-sintetico.md)
+- [Caso fictício — triagem de job cancelado](exemplos/caso-triagem-job.md)
+- [Guia de apresentação do portfólio](docs/guia-apresentacao-portfolio.md)
 - [Verificador de links locais](scripts/check_links.py)
 
 ## O que este projeto demonstra
